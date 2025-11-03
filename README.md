@@ -9,7 +9,7 @@ node server.js
 3. Run the React app
 npm start
 
-Open the app in your browser at bhttp://localhost:3000
+Open the app in your browser at http://localhost:3000
 
 Notes
 
